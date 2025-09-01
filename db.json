@@ -1,0 +1,50 @@
+{
+  "users": [],
+  "products": [
+    {
+      "id": "1",
+      "title": "CeraVe Hydrating Facial Cleanser",
+      "price": 14.99,
+      "description": "A gentle, non-foaming cleanser with hyaluronic acid and ceramides to restore the skin barrier while keeping skin hydrated.",
+      "category": "skincare",
+      "image": "https://www.cerave.hk/en-hk/-/media/Project/Loreal/BrandSites/CeraVe/Master/CeraveAPAC/Hong-Kong/Shared/packshots/hydrating-cleanser-new.png?h=559&la=en-HK&w=447&hash=26586C4FF5A640F882D762E0C6E25B126537BBC6",
+      "rating": 4.7
+    },
+    {
+      "id": "2",
+      "title": "Neutrogena Hydro Boost Water Gel",
+      "price": 18.49,
+      "description": "An oil-free moisturizer with hyaluronic acid that delivers long-lasting hydration and absorbs quickly for smooth, supple skin.",
+      "category": "skincare",
+      "image": "https://beautybaskets.in/wp-content/uploads/2021/03/Neutrogena-Hydro-Boost-Water-Gel-With-Hyaluronic-Acid-For-Dry-Skin-50-G.jpg",
+      "rating": 4.6
+    },
+    {
+      "id": "3",
+      "title": "The Ordinary Niacinamide 10% + Zinc 1%",
+      "price": 9.8,
+      "description": "A high-strength serum that visibly reduces the appearance of blemishes, improves skin texture, and helps balance sebum activity.",
+      "category": "skincare",
+      "image": "https://photos-us.bazaarvoice.com/photo/2/cGhvdG86ZGVjaWVt/cf209c95-276a-5456-b811-6dadb34b44dc",
+      "rating": 4.5
+    },
+    {
+      "id": "4",
+      "title": "La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60",
+      "price": 35.99,
+      "description": "A lightweight, broad-spectrum sunscreen with advanced UVA/UVB protection, formulated for all skin types including sensitive.",
+      "category": "skincare",
+      "image": "https://m.media-amazon.com/images/I/61qA+KLguKL.jpg",
+      "rating": 4.8
+    },
+    {
+      "id": "5",
+      "title": "Paula’s Choice 2% BHA Liquid Exfoliant",
+      "price": 34,
+      "description": "A leave-on exfoliant with salicylic acid that helps unclog pores, smooth wrinkles, and even out skin tone for radiant, clear skin.",
+      "category": "skincare",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS47PaZTtRxmnSIuAGTeh4fw1293XU-QjFIwQ&s",
+      "rating": 4.9
+    }
+  ]
+}
